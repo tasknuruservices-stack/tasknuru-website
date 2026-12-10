@@ -1,0 +1,597 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>TaskNuru | Digital Services, Payments & Business Support</title>
+
+  <meta name="description" content="TaskNuru is building a convenient digital services platform for Nigeria, bringing together airtime, data, bill payments, vouchers, document services, business support and customer assistance.">
+
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#10243a">
+  <meta name="author" content="TaskNuru">
+
+  <link rel="canonical" href="https://tasknuru.com/">
+
+  <!-- TaskNuru Favicon -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="/tasknuru-favicon.png">
+
+  <!-- Social Sharing -->
+  <meta property="og:title" content="TaskNuru | Your Tasks, Made Easy">
+  <meta property="og:description" content="A convenient platform for everyday digital services, payments, documents and business support across Nigeria.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tasknuru.com/">
+
+  <style>
+    :root {
+      --navy:#10243a;
+      --blue:#1769aa;
+      --teal:#16a6a1;
+      --ink:#172536;
+      --muted:#607080;
+      --pale:#f3f8fb;
+    }
+
+    * {
+      box-sizing:border-box;
+    }
+
+    html {
+      scroll-behavior:smooth;
+    }
+
+    body {
+      margin:0;
+      font-family:Arial,Helvetica,sans-serif;
+      color:var(--ink);
+      line-height:1.6;
+      background:#fff;
+    }
+
+    header {
+      background:var(--navy);
+      color:#fff;
+      padding:18px 6%;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+    }
+
+    .brand {
+      font-size:1.55rem;
+      font-weight:800;
+    }
+
+    .brand span {
+      color:#54d3c8;
+    }
+
+    header a {
+      color:#fff;
+      text-decoration:none;
+      font-weight:700;
+    }
+
+    .hero {
+      padding:76px 6% 70px;
+      background:linear-gradient(135deg,#10243a,#1769aa);
+      color:#fff;
+    }
+
+    .hero-inner {
+      max-width:1000px;
+      margin:auto;
+    }
+
+    .eyebrow {
+      color:#8ee8df;
+      font-weight:700;
+      text-transform:uppercase;
+      letter-spacing:1.5px;
+      font-size:.82rem;
+    }
+
+    h1 {
+      font-size:clamp(2.35rem,6vw,4.4rem);
+      line-height:1.08;
+      margin:14px 0;
+      max-width:800px;
+    }
+
+    .hero p {
+      max-width:700px;
+      font-size:1.12rem;
+      color:#e4edf5;
+    }
+
+    .button {
+      display:inline-block;
+      margin-top:18px;
+      background:#54d3c8;
+      color:#10243a;
+      padding:13px 22px;
+      border-radius:9px;
+      font-weight:800;
+      text-decoration:none;
+    }
+
+    main {
+      max-width:1100px;
+      margin:auto;
+      padding:56px 6%;
+    }
+
+    h2 {
+      font-size:2rem;
+      margin:0 0 10px;
+      color:var(--navy);
+    }
+
+    .intro {
+      color:var(--muted);
+      margin-top:0;
+      max-width:750px;
+    }
+
+    .category {
+      margin-top:42px;
+    }
+
+    .category h3 {
+      color:var(--navy);
+      font-size:1.4rem;
+      margin-bottom:6px;
+    }
+
+    .services {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:18px;
+      margin-top:20px;
+    }
+
+    .service {
+      background:var(--pale);
+      padding:23px;
+      border-radius:14px;
+      border:1px solid #e3edf3;
+    }
+
+    .service .icon {
+      font-size:1.7rem;
+    }
+
+    .service h4 {
+      margin:8px 0 5px;
+      color:var(--navy);
+      font-size:1.08rem;
+    }
+
+    .service p {
+      margin:0;
+      color:var(--muted);
+    }
+
+    .how {
+      background:#f7fafc;
+      padding:48px 6%;
+    }
+
+    .how-inner {
+      max-width:1100px;
+      margin:auto;
+    }
+
+    .steps {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+      gap:18px;
+      margin-top:24px;
+    }
+
+    .step {
+      background:#fff;
+      padding:20px;
+      border-radius:12px;
+      border:1px solid #e4edf2;
+    }
+
+    .number {
+      color:var(--teal);
+      font-weight:900;
+      font-size:1.25rem;
+    }
+
+    .why {
+      max-width:1100px;
+      margin:auto;
+      padding:56px 6%;
+    }
+
+    .benefits {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+      gap:16px;
+      margin-top:25px;
+    }
+
+    .benefit {
+      background:var(--pale);
+      padding:20px;
+      border-radius:12px;
+    }
+
+    .benefit h3 {
+      color:var(--navy);
+      margin:0 0 6px;
+    }
+
+    .benefit p {
+      color:var(--muted);
+      margin:0;
+    }
+
+    .contact {
+      text-align:center;
+      padding:56px 6%;
+      background:#f7fafc;
+    }
+
+    .contact p {
+      color:var(--muted);
+    }
+
+    .note {
+      max-width:850px;
+      margin:25px auto 0;
+      padding:15px 18px;
+      background:#eef6fa;
+      border-left:4px solid var(--teal);
+      border-radius:8px;
+      color:var(--muted);
+      font-size:.92rem;
+    }
+
+    footer {
+      text-align:center;
+      padding:22px;
+      background:var(--navy);
+      color:#dce7ef;
+      font-size:.9rem;
+    }
+
+    @media(max-width:600px) {
+      header {
+        padding:16px 5%;
+      }
+
+      .hero {
+        padding:58px 6%;
+      }
+
+      main {
+        padding:44px 6%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="brand">Task<span>Nuru</span></div>
+    <nav><a href="/track-order.html" style="margin-right:16px">Track order</a><a href="#contact">Contact us</a></nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+
+      <div class="eyebrow">Your everyday digital services platform</div>
+
+      <h1>Everyday tasks. Easier with TaskNuru.</h1>
+
+      <p>
+        From airtime and data to bill payments, vouchers,
+        documents and business support, TaskNuru is bringing
+        everyday digital services together in one convenient platform.
+      </p>
+
+      <a class="button"
+         href="mailto:tasknuruservices@gmail.com?subject=TaskNuru%20Service%20Enquiry">
+        Get in touch
+      </a>
+
+    </div>
+  </section>
+
+  <main>
+
+    <h2>Our Services</h2>
+
+    <p class="intro">
+      Practical digital services for individuals, entrepreneurs
+      and businesses across Nigeria.
+    </p>
+
+    <!-- AIRTIME AND DATA -->
+    <section class="category">
+
+      <h3>📱 Airtime &amp; Data</h3>
+
+      <p class="intro">
+        Convenient mobile recharge and connectivity services.
+      </p>
+
+      <div class="services">
+
+        <article class="service">
+          <div class="icon">📞</div>
+          <h4>Airtime Purchase</h4>
+          <p>Recharge supported mobile networks quickly and conveniently.</p>
+        </article>
+
+        <article class="service">
+          <div class="icon">🌐</div>
+          <h4>Data Purchase</h4>
+          <p>Choose from supported mobile data plans for your connectivity needs.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- BILLS AND SUBSCRIPTIONS -->
+    <section class="category">
+
+      <h3>💡 Bills &amp; Subscriptions</h3>
+
+      <p class="intro">
+        Manage supported household utility and entertainment payments.
+      </p>
+
+      <div class="services">
+
+        <article class="service">
+          <div class="icon">💡</div>
+          <h4>Electricity Bills</h4>
+          <p>Convenient payment requests for supported electricity providers.</p>
+        </article>
+
+        <article class="service">
+          <div class="icon">📺</div>
+          <h4>TV Subscriptions</h4>
+          <p>Manage supported television and entertainment subscription payments.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- AIRTIME AND VOUCHERS -->
+    <section class="category">
+
+      <h3>🎟️ Airtime &amp; Vouchers</h3>
+
+      <p class="intro">
+        Additional mobile credit and voucher services.
+      </p>
+
+      <div class="services">
+
+        <article class="service">
+          <div class="icon">💱</div>
+          <h4>Airtime-to-Cash</h4>
+          <p>Request conversion of eligible airtime through supported services.</p>
+        </article>
+
+        <article class="service">
+          <div class="icon">🎫</div>
+          <h4>Recharge PINs &amp; Vouchers</h4>
+          <p>Access supported mobile recharge PINs and digital vouchers.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- DOCUMENTS AND BUSINESS SUPPORT -->
+    <section class="category">
+
+      <h3>📁 Documents &amp; Business Support</h3>
+
+      <p class="intro">
+        Professional document preparation and practical support for everyday business tasks.
+      </p>
+
+      <div class="services">
+
+        <article class="service">
+          <div class="icon">📄</div>
+          <h4>CV &amp; Résumés</h4>
+          <p>Clean layouts and strong wording to help present your experience professionally.</p>
+        </article>
+
+        <article class="service">
+          <div class="icon">🧾</div>
+          <h4>Invoices</h4>
+          <p>Clear, well-organised invoices for individuals and businesses.</p>
+        </article>
+
+        <article class="service">
+          <div class="icon">🧾</div>
+          <h4>Receipts</h4>
+          <p>Neat payment records for your customers and your own books.</p>
+        </article>
+
+        <article class="service">
+          <div class="icon">✉️</div>
+          <h4>Formal Letters</h4>
+          <p>Applications, requests and complaints written in the right tone.</p>
+        </article>
+
+        <article class="service">
+          <div class="icon">📧</div>
+          <h4>Email Assistance</h4>
+          <p>Get help drafting, improving and organising professional emails.</p>
+        </article>
+
+        <article class="service">
+          <div class="icon">🗂️</div>
+          <h4>Document Support</h4>
+          <p>Typing, formatting and tidying up documents to make them ready to use.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- PAYMENTS AND CUSTOMER SERVICES -->
+    <section class="category">
+
+      <h3>💳 Payments &amp; Customer Services</h3>
+
+      <p class="intro">
+        A simpler way to request services and manage transactions.
+      </p>
+
+      <div class="services">
+
+        <article class="service">
+          <div class="icon">🔐</div>
+          <h4>Secure Payments</h4>
+          <p>Convenient payment options through supported and verified payment channels.</p>
+        </article>
+
+        <article class="service">
+          <div class="icon">📦</div>
+          <h4>Order Tracking</h4>
+          <p>Check the progress and status of your service requests.</p>
+        </article>
+
+        <article class="service">
+          <div class="icon">🤝</div>
+          <h4>Customer Support</h4>
+          <p>Get assistance with enquiries, orders and service-related issues.</p>
+        </article>
+
+        <article class="service">
+          <div class="icon">💬</div>
+          <h4>WhatsApp Service Access</h4>
+          <p>Our planned WhatsApp platform will bring service requests and customer assistance into one familiar place.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <div class="note">
+      <strong>Service availability:</strong>
+      TaskNuru is developing its full digital services platform.
+      Service availability will depend on successful provider,
+      payment and transaction integrations. Services that are not
+      yet operational will be clearly identified before customers
+      place requests or make payments.
+    </div>
+
+  </main>
+
+  <!-- HOW IT WORKS -->
+  <section class="how">
+
+    <div class="how-inner">
+
+      <h2>How TaskNuru Works</h2>
+
+      <p class="intro">
+        Our goal is to make everyday digital tasks simple and convenient.
+      </p>
+
+      <div class="steps">
+
+        <div class="step">
+          <div class="number">01</div>
+          <h3>Choose a Service</h3>
+          <p>Select the digital service or support you need.</p>
+        </div>
+
+        <div class="step">
+          <div class="number">02</div>
+          <h3>Provide Your Details</h3>
+          <p>Submit the required information for your request.</p>
+        </div>
+
+        <div class="step">
+          <div class="number">03</div>
+          <h3>Complete Your Request</h3>
+          <p>Follow the payment and confirmation process for the selected service.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- WHY TASKNURU -->
+  <section class="why">
+
+    <h2>Why TaskNuru?</h2>
+
+    <p class="intro">
+      We want to make everyday digital services easier
+      through practical solutions and clear communication.
+    </p>
+
+    <div class="benefits">
+
+      <div class="benefit">
+        <h3>⚡ Convenience</h3>
+        <p>Access multiple everyday services through one platform.</p>
+      </div>
+
+      <div class="benefit">
+        <h3>₦ Affordable Services</h3>
+        <p>Practical services designed with affordability in mind.</p>
+      </div>
+
+      <div class="benefit">
+        <h3>🔒 Privacy Matters</h3>
+        <p>Your information should be handled with care and used only for its intended purpose.</p>
+      </div>
+
+      <div class="benefit">
+        <h3>🤝 Friendly Support</h3>
+        <p>Clear communication and helpful assistance throughout your request.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+
+    <h2>Got a task? Send it our way.</h2>
+
+    <p>
+      Contact TaskNuru for enquiries, service information
+      and business support.
+    </p>
+
+    <a class="button"
+       href="mailto:tasknuruservices@gmail.com?subject=TaskNuru%20Service%20Enquiry">
+      Email TaskNuru
+    </a>
+
+    <p>
+      tasknuruservices@gmail.com
+    </p>
+
+  </section>
+
+  <footer>
+    © 2026 TaskNuru. Your Tasks, Made Easy.
+    <br>
+    Serving individuals and businesses across Nigeria.
+  </footer>
+
+</body>
+</html>
