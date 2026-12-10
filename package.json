@@ -1,0 +1,8 @@
+{
+  "name": "tasknuru-website",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@netlify/database": "*"
+  }
+}
